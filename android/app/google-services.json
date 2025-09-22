@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "399701318389",
+    "firebase_url": "https://fir-notes-58084-default-rtdb.firebaseio.com",
+    "project_id": "fir-notes-58084",
+    "storage_bucket": "fir-notes-58084.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:399701318389:android:33ff3e340c272ee1c203bc",
+        "android_client_info": {
+          "package_name": "com.example.firebase_notes"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyClEcXPnLuxif0TjZzPMD56IR9d6PdRnIk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:399701318389:android:a5d38d4b78871907c203bc",
+        "android_client_info": {
+          "package_name": "com.example.notes_views"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyClEcXPnLuxif0TjZzPMD56IR9d6PdRnIk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
